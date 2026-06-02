@@ -1,0 +1,7 @@
+[autorun]
+ICON=autorun.exe,0
+OPEN=autorun.exe /d srviewer\index.htm index.htm cdviewer.exe
+SHELL\srviewer\command=autorun.exe srviewer\index.htm
+SHELL\srviewer=Reporting Tool
+SHELL\cdviewer\command=autorun.exe /d
+SHELL\cdviewer=Dicom Viewer
