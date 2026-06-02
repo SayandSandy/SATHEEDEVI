@@ -1,0 +1,6 @@
+*.zip
+*.jar
+jre/
+New folder/jre/
+DICOMDIR
+New folder/DICOMDIR
